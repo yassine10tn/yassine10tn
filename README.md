@@ -2,7 +2,9 @@
 
 **Data Science & AI. I build LLM and RAG applications, and I care about measuring whether they actually work.**
 
-I come from a software engineering background and moved into data science and AI. I like projects that go from raw data to a working product, and I'm not satisfied until the evaluation shows it holds up.
+I come from a software engineering background and moved into data science and AI. I like projects that go from raw data to a working product.
+
+> *I don't just analyze the problem, I build the solution.*
 
 One lesson that stuck with me: in a RAG assistant I built, a question completely outside the course content scored as high on retrieval as the weakest in-scope one. A similarity threshold alone wasn't enough, so I evaluate the full pipeline's behavior, not just retrieval.
 
