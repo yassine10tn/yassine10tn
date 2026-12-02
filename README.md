@@ -23,7 +23,15 @@ One lesson that stuck with me: in a RAG assistant I built, a question completely
 
 ## Stack
 
-`Python` · `FastAPI` · `Next.js` · `PyTorch` · `scikit-learn` · `Docker` · `SQL`
+**Languages:** `Python` · `R` · `SQL` · `JavaScript` · `C#` · `Java` · `C++`
+
+**Data Science & AI:** `PyTorch` · `TensorFlow` · `scikit-learn` · `Transformers` · `LangChain` · `FAISS` · `Ollama` · `Pandas` · `NumPy`
+
+**Data Engineering & BI:** `Hadoop` · `Talend` · `Power BI` · `Looker Studio` · `Matplotlib` · `Seaborn`
+
+**Web & Backend:** `FastAPI` · `Next.js` · `React` · `Angular` · `Node.js` · `.NET`
+
+**Databases & Tools:** `MongoDB` · `Oracle` · `SQLite` · `Docker` · `Git`
 
 📍 Based in Tunisia. Open to collaborating on data science and AI projects.
 
