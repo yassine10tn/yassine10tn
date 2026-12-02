@@ -6,12 +6,11 @@ I come from a software engineering background and moved into data science and AI
 
 > *I don't just analyze the problem, I build the solution.*
 
-One lesson that stuck with me: in a RAG assistant I built, a question completely outside the course content scored as high on retrieval as the weakest in-scope one. A similarity threshold alone wasn't enough, so I evaluate the full pipeline's behavior, not just retrieval.
+One lesson that stuck with me: in a RAG assistant I built, an out-of-scope question scored as high on retrieval as the weakest in-scope one. A similarity threshold alone wasn't enough, so I evaluate the full pipeline, not just retrieval.
 
 ## What I work on
 
 - 🤖 **LLM & RAG applications**: document question-answering with citations, summaries, and quizzes.
-- 🧪 **Evaluation**: test sets that include out-of-scope questions, not just the easy cases.
 - 📊 **Machine Learning & Data Analysis**: end-to-end pipelines from preprocessing to model evaluation.
 - 🏗️ **Data Engineering**: ETL pipelines, big data processing, and dashboards.
 - 🌐 **Full-stack delivery**: APIs, authentication, and interfaces around the AI.
@@ -37,4 +36,4 @@ One lesson that stuck with me: in a RAG assistant I built, a question completely
 
 📍 Based in Tunisia. Open to collaborating on data science and AI projects.
 
-📫 [yassine.amri@esen.tn](mailto:yassine.amri@esen.tn) · [LinkedIn](https://linkedin.com/in/yassine-amri-) · [Portfolio](https://yassine-amri-portfolio.vercel.app)
+📫 [yacineamri456@gmail.com](mailto:yacineamri456@gmail.com) · [LinkedIn](https://linkedin.com/in/yassine-amri-) · [Portfolio](https://yassine-amri-portfolio.vercel.app)
